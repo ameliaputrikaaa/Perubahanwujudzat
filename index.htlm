@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perubahan Wujud Zat | Media Pembelajaran Interaktif</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 500px; /* Adjust based on content height */
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        /* Custom styling for touch feedback */
+        .accordion-header:active {
+            background-color: #e5e7eb;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl p-6 sm:p-10">
+        
+        <!-- Header -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-blue-800 mb-2">Perubahan Wujud Zat</h1>
+            <p class="text-lg text-gray-600">Media Pembelajaran Interaktif Ilmu Pengetahuan Alam (IPA)</p>
+            <div class="w-20 h-1 bg-blue-500 mx-auto mt-4 rounded-full"></div>
+        </header>
+
+        <!-- Main Content (Accordion) -->
+        <div id="accordion" class="space-y-4">
+
+            <!-- 1. Mencair (Padat ke Cair) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150 rounded-t-xl" onclick="toggleAccordion(this)">
+                    <span>1. Mencair (Melting)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **padat** menjadi **cair** karena adanya penyerapan kalor (panas).</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Es batu yang diletakkan di suhu ruangan.</li>
+                        <li>Lilin yang dipanaskan.</li>
+                        <li>Logam yang dileburkan.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Mencair:</p>
+                        <!-- Gambar Mencair -->
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Membeku (Cair ke Padat) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleAccordion(this)">
+                    <span>2. Membeku (Freezing)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **cair** menjadi **padat** karena adanya pelepasan kalor (dingin).</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Air yang dimasukkan ke dalam *freezer* menjadi es.</li>
+                        <li>Pembuatan agar-agar.</li>
+                        <li>Pencetakan lilin.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Membeku:</p>
+                        <!-- Gambar Membeku -->
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Menguap (Cair ke Gas) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleAccordion(this)">
+                    <span>3. Menguap (Evaporation)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **cair** menjadi **gas/uap** karena adanya penyerapan kalor (panas).</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Air yang dimasak hingga mendidih.</li>
+                        <li>Bensin yang dibiarkan di udara terbuka.</li>
+                        <li>Pakaian basah yang dijemur menjadi kering.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Menguap:</p>
+                        <!-- Gambar Menguap -->
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 4. Mengembun (Gas ke Cair) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleAccordion(this)">
+                    <span>4. Mengembun (Condensation)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **gas/uap** menjadi **cair** karena adanya pelepasan kalor (pendinginan).</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Terbentuknya titik-titik air di luar gelas berisi es.</li>
+                        <li>Terbentuknya embun di pagi hari.</li>
+                        <li>Tutup panci yang dipanaskan terdapat tetesan air.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Mengembun:</p>
+                        <!-- Gambar Mengembun -->
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Menyublim (Padat ke Gas) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleAccordion(this)">
+                    <span>5. Menyublim (Sublimation)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **padat** langsung menjadi **gas/uap** tanpa melalui fase cair. Terjadi karena penyerapan kalor.</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Kapur barus (kamper) yang diletakkan di lemari lama-kelamaan mengecil dan habis.</li>
+                        <li>Es kering (karbondioksida padat) yang mengeluarkan asap saat dipanaskan.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Menyublim:</p>
+                        <!-- Gambar Menyublim -->
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Mengkristal / Mendeposisi (Gas ke Padat) -->
+            <div class="accordion-item bg-white rounded-xl shadow-lg border border-gray-200">
+                <button class="accordion-header w-full flex justify-between items-center p-5 font-semibold text-left text-xl text-gray-800 bg-gray-50 hover:bg-gray-100 transition duration-150 rounded-b-xl" onclick="toggleAccordion(this)">
+                    <span>6. Mengkristal / Mendeposisi (Deposition)</span>
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content px-5 text-gray-700">
+                    <p class="mb-4">Perubahan wujud zat dari **gas/uap** langsung menjadi **padat** tanpa melalui fase cair. Terjadi karena pelepasan kalor (pendinginan).</p>
+                    <p class="font-medium text-blue-600 mb-2">Contoh:</p>
+                    <ul class="list-disc list-inside ml-4 space-y-1">
+                        <li>Terbentuknya salju atau embun beku (frost) di daerah dingin.</li>
+                        <li>Proses pembuatan garam dari uap air laut.</li>
+                    </ul>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm italic text-gray-500 mb-2">Visualisasi Proses Mengkristal:</p>
+                        <!-- Gambar Mengkristal -->
+                        
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Diagram Kunci -->
+        <div class="mt-10 p-5 bg-blue-50 rounded-xl border border-blue-200">
+            <h2 class="text-2xl font-bold text-blue-700 mb-3 text-center">Diagram Kunci Perubahan Wujud</h2>
+            <p class="text-center text-gray-700 mb-4">Pahami pergerakan kalor (panas) dalam setiap proses:</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4 text-center">
+                <div class="p-3 bg-red-100 rounded-lg shadow-inner">
+                    <p class="font-bold text-red-700">Membutuhkan/Menyerap Kalor:</p>
+                    <p class="text-red-600">Mencair, Menguap, Menyublim</p>
+                </div>
+                <div class="p-3 bg-green-100 rounded-lg shadow-inner">
+                    <p class="font-bold text-green-700">Melepas Kalor:</p>
+                    <p class="text-green-600">Membeku, Mengembun, Mengkristal</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // JavaScript for Accordion Interactivity
+        function toggleAccordion(button) {
+            const item = button.closest('.accordion-item');
+            const content = item.querySelector('.accordion-content');
+            const icon = button.querySelector('svg');
+
+            // Close all other open items
+            document.querySelectorAll('.accordion-item.active').forEach(activeItem => {
+                if (activeItem !== item) {
+                    activeItem.classList.remove('active');
+                    activeItem.querySelector('.accordion-content').style.maxHeight = '0';
+                    activeItem.querySelector('svg').classList.remove('rotate-180');
+                }
+            });
+
+            // Toggle the clicked item
+            item.classList.toggle('active');
+            if (item.classList.contains('active')) {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.classList.add('rotate-180');
+            } else {
+                content.style.maxHeight = '0';
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+
+</body>
+</html>
+
